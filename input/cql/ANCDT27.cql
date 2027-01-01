@@ -53,7 +53,7 @@ define "Should Provide counselling on pre-eclampsia risk":
   AND ("Gestational age" ≥ 12 weeks))
 */
 define "Should Provide counselling on pre-eclampsia risk 2":
-  ContactData."Gestational age" <= 12 'weeks'
+  ContactData."Gestational age" >= 12 'weeks'
     and (
       ContactData."Number of fetuses" >= 2
         or ContactData."Past pregnancy complications" in Cx."Past pregnancy complications - Pre-eclampsia Choices"
@@ -96,7 +96,7 @@ define "Should Provide counselling on pre-eclampsia risk 2":
 */
 define "Should Provide counselling on pre-eclampsia risk 3":
   Config."Population with low dietary calcium intake"
-    and ContactData."Gestational age" <= 12 'weeks'
+    and ContactData."Gestational age" >= 12 'weeks'
     and (
       ContactData."Number of fetuses" >= 2
         or ContactData."Past pregnancy complications" in Cx."Past pregnancy complications - Pre-eclampsia Choices"
