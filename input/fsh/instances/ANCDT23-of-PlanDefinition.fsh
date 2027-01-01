@@ -117,7 +117,7 @@ Usage: #example
 * extension[=].extension[+].url = "name"
 * extension[=].extension[=].valueString = "Should Conduct REQUIRED gestational diabetes mellitus (GDM) counselling 4"
 * extension[=].extension[+].url = "statement"
-* extension[=].extension[=].valueString = "/*\n153 mg/dL ≤ \"75 g OGTT – 2 hours results\" < 200 mg/dL\n*/\ndefine \"Should Conduct REQUIRED gestational diabetes mellitus (GDM) counselling 4\":\n  ContactData.\"75 g oral glucose tolerance test (OGTT) - 2 hours\" in Interval[180 'mg/dL', 200 'mg/dL')"
+* extension[=].extension[=].valueString = "/*\n153 mg/dL ≤ \"75 g OGTT – 2 hours results\" < 200 mg/dL\n*/\ndefine \"Should Conduct REQUIRED gestational diabetes mellitus (GDM) counselling 4\":\n  ContactData.\"75 g oral glucose tolerance test (OGTT) - 2 hours\" in Interval[153 'mg/dL', 200 'mg/dL')"
 * extension[=].extension[+].url = "displaySequence"
 * extension[=].extension[=].valueInteger = 12
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition"
