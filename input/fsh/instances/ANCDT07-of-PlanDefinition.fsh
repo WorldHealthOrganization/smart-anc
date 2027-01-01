@@ -45,7 +45,7 @@ Usage: #example
 * extension[=].extension[+].url = "name"
 * extension[=].extension[=].valueString = "Should Ultrasound scan is optional 2"
 * extension[=].extension[+].url = "statement"
-* extension[=].extension[=].valueString = "/*\n(\"Ultrasound scan conducted\" = FALSE)\n  AND (\"Ultrasound available at the health-care facility\" = FALSE)\n  AND (\"Gestational age\" ≥ 24 weeks)\n*/\ndefine \"Should Ultrasound scan is optional 2\":\n  ContactData.\"Ultrasound done\" is false\n    and not Config.\"Ultrasound available at the health-care facility\" = false\n    and ContactData.\"Gestational age\" >= 24 'weeks'"
+* extension[=].extension[=].valueString = "/*\n(\"Ultrasound scan conducted\" = FALSE)\n  AND (\"Ultrasound available at the health-care facility\" = FALSE)\n  AND (\"Gestational age\" ≥ 24 weeks)\n*/\ndefine \"Should Ultrasound scan is optional 2\":\n  ContactData.\"Ultrasound done\" is false\n    and Config.\"Ultrasound available at the health-care facility\" = false\n    and ContactData.\"Gestational age\" >= 24 'weeks'"
 * extension[=].extension[+].url = "displaySequence"
 * extension[=].extension[=].valueInteger = 4
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition"
@@ -81,7 +81,7 @@ Usage: #example
 * extension[=].extension[+].url = "name"
 * extension[=].extension[=].valueString = "Should Refer to a facility with ultrasound equipment"
 * extension[=].extension[+].url = "statement"
-* extension[=].extension[=].valueString = "/*\n(\"Ultrasound scan conducted\" = FALSE)\n  AND (\"Ultrasound available at the health-care facility\" = FALSE)\n  AND (\"Gestational age\" < 24 weeks)\n*/\ndefine \"Should Refer to a facility with ultrasound equipment\":\n  ContactData.\"Ultrasound done\" is false\n    and not Config.\"Ultrasound available at the health-care facility\" = false\n    and ContactData.\"Gestational age\" < 24 'weeks'"
+* extension[=].extension[=].valueString = "/*\n(\"Ultrasound scan conducted\" = FALSE)\n  AND (\"Ultrasound available at the health-care facility\" = FALSE)\n  AND (\"Gestational age\" < 24 weeks)\n*/\ndefine \"Should Refer to a facility with ultrasound equipment\":\n  ContactData.\"Ultrasound done\" is false\n    and Config.\"Ultrasound available at the health-care facility\" = false\n    and ContactData.\"Gestational age\" < 24 'weeks'"
 * extension[=].extension[+].url = "displaySequence"
 * extension[=].extension[=].valueInteger = 8
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition"

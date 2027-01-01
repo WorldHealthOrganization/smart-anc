@@ -40,7 +40,7 @@ define "Should Conduct ultrasound scan":
 */
 define "Should Refer to a facility with ultrasound equipment":
   ContactData."Ultrasound done" is false
-    and not Config."Ultrasound available at the health-care facility" = false
+    and Config."Ultrasound available at the health-care facility" = false
     and ContactData."Gestational age" < 24 'weeks'
 
 /*
@@ -60,5 +60,5 @@ define "Should Ultrasound scan is optional":
 */
 define "Should Ultrasound scan is optional 2":
   ContactData."Ultrasound done" is false
-    and not Config."Ultrasound available at the health-care facility" = false
+    and Config."Ultrasound available at the health-care facility" = false
     and ContactData."Gestational age" >= 24 'weeks'
