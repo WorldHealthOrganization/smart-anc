@@ -33,7 +33,7 @@ define "Should Conduct REQUIRED gestational diabetes mellitus (GDM) counselling 
 153 mg/dL ≤ "75 g OGTT – 2 hours results" < 200 mg/dL
 */
 define "Should Conduct REQUIRED gestational diabetes mellitus (GDM) counselling 4":
-  ContactData."75 g oral glucose tolerance test (OGTT) - 2 hours" in Interval[180 'mg/dL', 200 'mg/dL')
+  ContactData."75 g oral glucose tolerance test (OGTT) - 2 hours" in Interval[153 'mg/dL', 200 'mg/dL')
 
 /*
 "Fasting plasma glucose results" ≥ 126 mg/dL
